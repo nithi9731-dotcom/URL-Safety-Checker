@@ -1,0 +1,15 @@
+{
+  "name": "url-safety-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "URLShield — Full-stack MERN static heuristic URL safety checker",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix backend install && npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test"
+  }
+}
